@@ -1,0 +1,16 @@
+series,r_vs_monthly_return,n_vs_monthly_return,r_vs_nifty_return_prev_1m,n_vs_nifty_return_prev_1m,r_vs_nifty_return_prev_3m,n_vs_nifty_return_prev_3m,r_vs_nifty_return_prev_6m,n_vs_nifty_return_prev_6m
+large_cap,-0.398,82,-0.425,82,-0.482,80,-0.285,77
+large_mid_cap,-0.412,82,-0.347,82,-0.317,80,-0.245,77
+mid_cap,-0.388,82,-0.357,82,-0.42,80,-0.358,77
+small_cap,-0.181,82,-0.254,82,-0.399,80,-0.522,77
+flexi_cap,-0.208,70,-0.049,70,-0.242,70,-0.156,70
+multi_cap,0.026,82,-0.133,82,-0.037,80,0.017,77
+sectoral_thematic,-0.122,82,0.084,82,0.23,80,0.457,77
+elss,-0.307,82,-0.334,82,-0.377,80,-0.214,77
+equity_total,-0.362,82,-0.353,82,-0.35,80,-0.226,77
+debt_total,0.295,82,0.108,82,-0.035,80,0.016,77
+hybrid_total,0.3,82,0.121,82,0.042,80,0.294,77
+gold_etf,-0.044,82,-0.006,82,0.022,80,0.043,77
+arbitrage,0.387,82,0.15,82,-0.014,80,0.332,77
+balanced_advantage,0.042,82,0.043,82,0.223,80,0.306,77
+multi_asset,-0.168,82,0.0,82,0.099,80,-0.061,77

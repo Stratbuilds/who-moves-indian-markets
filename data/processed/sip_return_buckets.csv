@@ -1,0 +1,5 @@
+return_bucket,months,mean_nifty_return_pct,mean_sip_mom_change_pct,median_sip_mom_change_pct,share_months_sip_rose_pct,mean_sip_contribution_cr,mean_equity_net_cr,share_months_equity_net_positive_pct
+fall_over_5pct,6,-9.85,1.87,1.05,66.7,22176,28744,100.0
+fall_0_to_5pct,29,-1.98,0.91,0.53,48.3,18208,19732,93.1
+rise_0_to_5pct,32,2.29,3.14,2.42,84.4,18683,18254,93.8
+rise_over_5pct,16,8.25,0.19,-0.44,43.8,14765,9813,75.0

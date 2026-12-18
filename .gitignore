@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+# Raw downloads are reproducible via src/fetch_*.py; keep manifests, not bulk raw
+data/raw/amfi/
+data/raw/nse_indices/
+# Charts are committed as SVG (text); PNGs are generated alongside locally
+outputs/*.png
+# Personal interview preparation notes — kept local, not published
+docs/interview-notes.md

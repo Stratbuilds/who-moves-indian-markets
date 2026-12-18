@@ -1,0 +1,14 @@
+id,finding,value,period,caveat
+regime_cushion_share,FPI sell / DII buy months share,52.1% (37/71),Jan 2021-Nov 2026,Monthly FPI-NSDL x DII-NSE; descriptive
+regime_cushion_median_return,"Median Nifty return, cushion months",-0.41%,Jan 2021-Nov 2026,Offset in size != price support same month
+regime_both_buy_median_return,"Median Nifty return, both-buy months",+2.17%,Jan 2021-Nov 2026,Correlation is not causation
+sip_in_big_falls,"Mean SIP contribution MoM change, Nifty fall >5%",+1.87% (n=6),Jan 2020-Nov 2026,SIP gross; MoM has calendar noise
+sip_after_big_falls,Mean SIP MoM change month after >5% fall,-0.98% (n=6),Jan 2020-Nov 2026,"Small n; reaction, not proof of stopping"
+equity_net_negative_months,Months open-ended equity net flow < 0,8/83 (Jul 2020-Feb 2021 only),Jan 2020-Nov 2026,SIP gross stayed positive throughout
+stoppage_median,Median SIP stoppage ratio,80.1% (n=26),Sep 2024-Nov 2026,Apr 2025 clean-up excluded; >100% in 7 months
+small_mid_share_2026,"Small+mid share of equity net flow, 2026",40.6%,Jan-Nov 2026,"Share of net flow, not of AUM"
+large_share_2026,"Large-cap share of equity net flow, 2026",2.9%,Jan-Nov 2026,"Share of net flow, not of AUM"
+gold_last12,"Gold ETF net flow, last 12 months","Rs 70,123 cr",Dec 2025-Nov 2026,"vs Rs 31,955 cr prior 12m"
+sectoral_chasing,Sectoral/thematic intensity vs prev-6m Nifty return,r=+0.46,Jan 2020-Nov 2026,Broad-market proxy; not own-benchmark test
+smallcap_vs_lagged,Small-cap intensity vs prev-6m Nifty return,r=-0.52,Jan 2020-Nov 2026,Negative: intensity higher after weak 6m
+equity_intensity_down_up,"Equity flow intensity, down vs up months",0.95% vs 0.67% of prior AUM,Feb 2020-Nov 2026,"Mean; same-month, descriptive"

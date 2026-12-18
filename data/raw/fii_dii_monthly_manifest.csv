@@ -1,0 +1,3 @@
+file,source_url,accessed,bytes,sha256,rows,columns
+data/raw/fpi_monthly_fiimarkets.csv,https://fii.markets/api/v1/fpi/monthly?from=2020-01&to=2026-11&format=csv&currency=inr,2026-12-14,4010,56b4f8ccd3f262d4f5051e8134723141a6e6888d3dca17b751909f09660fe44c,83,month;equity;debt;debt_general;debt_vrr;debt_far;hybrid;mutual_funds;aif;total
+data/raw/dii_monthly_fiimarkets.csv,https://fii.markets/api/v1/dii/monthly?from=2021-01&to=2026-11&format=csv,2026-12-14,3960,150549a1dc5413347608f97cd70f98554fa47dbc13248f8e3a40f6dd3d9738ea,71,month;bank;dfi;insurance;mf;nps;total
